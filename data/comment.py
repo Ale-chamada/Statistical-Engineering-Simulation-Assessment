@@ -1,0 +1,1 @@
+#This file contains mock startup salary data used to test the statistical engine and detect outliers
