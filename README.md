@@ -100,7 +100,7 @@ statistical_engine/
 ## 🚀 Setup & Execution
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/Ale-chamada/Statistical-Engineering-Simulation-Assessment
 cd statistical_engine
 python main.py
 🧪 Running Tests
